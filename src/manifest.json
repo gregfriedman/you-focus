@@ -30,5 +30,5 @@
     "128": "images/YouFocus128x128.png"
   },
   "manifest_version": 3,
-  "minimum_chrome_version": "95"
+  "minimum_chrome_version": "112"
 }
