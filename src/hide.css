@@ -1,8 +1,34 @@
-body.hideMode.awake.hideHomepageVideos ytd-two-column-browse-results-renderer[page-subtype="home"], /* hide homepage video feed */
-body.hideMode.awake.hideHomepageVideos ytm-single-column-browse-results-renderer, /* mobile hide homepage video feed */
-body.hideMode.awake.hideHomepageSidebar ytd-mini-guide-renderer[role="navigation"], /* minimized sidebar */
-body.hideMode.awake.hideHomepageSidebar tp-yt-app-drawer[role="navigation"], /* maximized sidebar */
-body.hideMode.awake.hideHomepageSidebar yt-icon-button#guide-button.ytd-masthead, /* menu button to open sidebar */
+/* BEGIN: Trying a new css structuring approach */
+body.hideMode.awake {
+
+  /*
+  Hide videos on the homepage
+  */
+  &.hideHomepageVideos {
+    /* desktop */
+    & ytd-two-column-browse-results-renderer[page-subtype="home"] {
+      display: none;
+    }
+    /* mobile */
+    & ytm-single-column-browse-results-renderer:has(yt-thumbnail-view-model) {
+      display: none
+    }
+  }
+
+  /*
+  Hide sidebar on the homepage
+  */
+  &.hideHomepageSidebar {
+    & ytd-mini-guide-renderer[role="navigation"], /* minimized sidebar */
+    & tp-yt-app-drawer[role="navigation"], /* maximized sidebar */
+    & yt-icon-button#guide-button.ytd-masthead /* menu button to open sidebar */ {
+      display: none;
+    }
+  }
+}
+/* END: Trying a new css structuring approach */
+
+/* From here down is the legacy css structuring approach */
 body.hideMode.awake.hidePlayerRelated #related /* hide related sidebar on video player */,
 body.hideMode.awake.hidePlayerRelated .single-column-watch-next-modern-panels[section-identifier="related-items"], /* mobile hide related sidebar on video player */
 body.hideMode.awake.hidePlayerEndwall .ytp-fullscreen-grid[title="More videos (v)"] /* hide endwall on video player*/,
