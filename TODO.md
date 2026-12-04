@@ -3,6 +3,8 @@
 - mobile: Add mobile specific classes to hide.css
 - mobile: e2e test mobile
 
+- Generate fixtures using burner gmail account so we are testing against the most common layout
+- 
 - Report issue => Tally form with extension version, browser version, OS (single source, user doesn't have to reveal email, free)
 - Request feature => Tally form
 - Hardening: switch to browser.storage.local to avoid sending data to Google
