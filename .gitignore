@@ -9,6 +9,8 @@ node_modules/
 
 /tests/fixtures/home/**/*
 !/tests/fixtures/home/README.md
+/tests/fixtures/home-mobile-first-use/**/*
+!/tests/fixtures/home-mobile-first-use/README.md
 /tests/fixtures/watch/**/*
 !/tests/fixtures/watch/README.md
 /tests/fixtures/shorts/**/*
@@ -17,3 +19,5 @@ node_modules/
 /test-results/
 
 dist/
+
+xcuserdata/

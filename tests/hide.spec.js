@@ -110,6 +110,28 @@ describe('homepage', () => {
       mask: complianceMasks(page),
     })
   })
+
+  describe('mobile', () => {
+    test.use({ viewport: { width: 390, height: 664 } })
+    test('only the masthead with the search bar is visible on mobile', async ({
+      page,
+    }) => {
+      // Act
+      await gotoFixture(
+        page,
+        join(fixturesDir, 'home-mobile-first-use/index.html')
+      )
+
+      // Assert
+      await expect(page.locator('body')).toHaveClass(/hideMode/) // main.js ran
+      await expect(page).toHaveScreenshot(
+        'homepage-mobile-first-use-hidden.png',
+        {
+          mask: complianceMasks(page),
+        }
+      )
+    })
+  })
 })
 
 describe('watch', () => {
